@@ -68,3 +68,11 @@ Aplicando la fórmula establecida en la guía GA-EXP-02 - SUM con los niveles as
 \text{Nota} &= \frac{10(3) + 20(4) + 15(3) + 20(4) + 25(2) + 10(4)}{4} \times \frac{10}{100} \\
             &= \frac{30 + 80 + 45 + 80 + 50 + 40}{4} \times 0.1 = \frac{325}{4} \times 0.1 = \mathbf{8.125}
 \end{align*}
+
+\section*{S4. Retroalimentación constructiva}
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Punto fuerte (específico y medible):} La demostración en vivo con Gemini aplicada al caso \textit{PrintFlow} diferenció con claridad 4 perfiles de actores (cliente, vendedor, operador y administrador) y vinculó cada requisito candidato con hechos comprobables del dominio y criterios de revisión humana.
+    \item \textbf{Aspecto a mejorar (específico y medible):} Incorporar una tabla comparativa con al menos 3 criterios explícitos (por ejemplo: precisión contextual, riesgo de alucinación y trazabilidad) entre al menos 2 modelos o herramientas de IA generativa, y asegurar la preparación y asistencia de todos los integrantes del equipo BCCH para evitar la lectura de secciones ajenas.
+\end{itemize}
+
+\end{document}
