@@ -41,3 +41,23 @@
     Docente: & Gleiston C. Guerrero Ulloa, PhD \\
     \bottomrule
 \end{tabularx}
+
+\section*{S2. Registro de indicadores}
+\renewcommand{\arraystretch}{1.35}
+\begin{tabularx}{\textwidth}{|p{2.9cm}|c|c|X|}
+    \hline
+    \textbf{Dimensión} & \textbf{Peso} & \textbf{Nivel (0--4)} & \textbf{Evidencia concreta y observable} \\
+    \hline
+    \textbf{D1.} Cumplimiento de la guía & 10 & 3 & Cubrió los puntos requeridos (fundamentos de elicitación, modelos de lenguaje, apoyo en elicitación, riesgos y revisión humana) e incluyó demostración en vivo; sin embargo, expuso únicamente un integrante (Kevin Contreras) debido a la inasistencia del resto del equipo BCCH. \\
+    \hline
+    \textbf{D2.} Fundamentación conceptual & 20 & 4 & Empleó con exactitud más de tres términos clave de IR: \textit{elicitación de requisitos}, \textit{requisitos candidatos}, \textit{validación y revisión humana}, \textit{criterios de aceptación} y \textit{ambigüedad de dominio}.\\
+    \hline
+    \textbf{D3.} Desarrollo técnico & 15 & 3 & Mostró fuentes visibles en las diapositivas y aplicó el caso práctico \textit{PrintFlow} (pedidos de impresión personalizados) con Gemini, estructurando preguntas por rol (cliente, vendedor, operador, administrador) y requisitos candidatos; faltó comparar explícitamente al menos dos herramientas o enfoques con tres criterios tabulados. \\
+    \hline
+    \textbf{D4.} Análisis y recomendación & 20 & 4 & Presentó conclusiones específicas derivadas del caso \textit{PrintFlow}: aporte observado en lluvia de ideas por rol, necesidad de revisión humana, consultas pendientes sobre reglas operativas y límites por dependencia del \textit{prompt} y alucinaciones. \\
+    \hline
+    \textbf{D5.} Comunicación oral y visual & 25 & 2 & Expuso de forma fluida la sección que le correspondía, apoyado en demostración práctica en vivo con Gemini y diapositivas legibles; sin embargo, leyó una pequeña parte de las diapositivas al asumir las secciones de los integrantes que no asistieron. \\
+    \hline
+    \textbf{D6.} Fuentes y créditos & 10 & 4 & Las diapositivas incluyeron referencias bibliográficas visibles en formato IEEE con autor, año y fuente verificable respaldando el uso de IA generativa en Ingeniería de Requerimientos. \\
+    \hline
+\end{tabularx}
