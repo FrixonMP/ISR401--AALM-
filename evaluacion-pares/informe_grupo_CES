@@ -65,3 +65,11 @@ Aplicando la fórmula establecida en la guía GA-EXP-02 - SUM con los niveles as
 \text{Nota} &= \frac{10(4) + 20(4) + 15(4) + 20(4) + 25(4) + 10(4)}{4} \times \frac{10}{100} \\
             &= \frac{40 + 80 + 60 + 80 + 100 + 40}{4} \times 0.1 = \frac{400}{4} \times 0.1 = \mathbf{10.00}
 \end{align*}
+
+\section*{S4. Retroalimentación constructiva}
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Punto fuerte específico y medible:} La demostración en vivo en ReqView integró de forma secuencial las 4 operaciones clave de gestión la creación con plantilla, asignación de atributos, vinculación de trazabilidad \texttt{REQ-02 <-> CP-02} y auditoría en historial de cambios, respondiendo con precisión a la pregunta del docente.
+    \item \textbf{Aspecto a mejorar específico y medible:} Incorporar en la diapositiva comparativa entre ReqView y Jira al menos 3 criterios cuantificables como formatos de intercambio ReqIF, modelo de licenciamiento y niveles de trazabilidad y mostrar al menos 3 requisitos vinculados a sus respectivos casos de prueba en la matriz de trazabilidad.
+\end{itemize}
+
+\end{document}
