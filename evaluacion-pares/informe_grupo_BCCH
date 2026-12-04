@@ -61,3 +61,10 @@
     \textbf{D6.} Fuentes y créditos & 10 & 4 & Las diapositivas incluyeron referencias bibliográficas visibles en formato IEEE con autor, año y fuente verificable respaldando el uso de IA generativa en Ingeniería de Requerimientos. \\
     \hline
 \end{tabularx}
+
+\section*{S3. Nota sugerida calculada}
+Aplicando la fórmula establecida en la guía GA-EXP-02 - SUM con los niveles asignados ($n_1=3$, $n_2=4$, $n_3=3$, $n_4=4$, $n_5=2$, $n_6=4$):
+\begin{align*}
+\text{Nota} &= \frac{10(3) + 20(4) + 15(3) + 20(4) + 25(2) + 10(4)}{4} \times \frac{10}{100} \\
+            &= \frac{30 + 80 + 45 + 80 + 50 + 40}{4} \times 0.1 = \frac{325}{4} \times 0.1 = \mathbf{8.125}
+\end{align*}
