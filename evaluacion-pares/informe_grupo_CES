@@ -39,3 +39,22 @@
     \bottomrule
 \end{tabularx}
 
+\section*{S2. Registro de indicadores}
+\renewcommand{\arraystretch}{1.35}
+\begin{tabularx}{\textwidth}{|p{2.9cm}|c|c|X|}
+    \hline
+    \textbf{Dimensión} & \textbf{Peso} & \textbf{Nivel (0--4)} & \textbf{Evidencia concreta y observable} \\
+    \hline
+    \textbf{D1.} Cumplimiento de la guía & 10 & 4 & Participaron los tres integrantes del equipo CES (Mayra Córdova, Ángelo Espinoza y Joseph Saltos), cubriendo definición, configuración, funciones, ventajas, limitaciones, comparativa y demostración funcional completa en ReqView. \\
+    \hline
+    \textbf{D2.} Fundamentación conceptual & 20 & 4 & Diferenciaron con precisión las técnicas de elicitación (\textit{entrevistas, observación y talleres}) frente a la gestión documental, empleando términos de IR como \textit{atributos de requisitos}, \textit{trazabilidad bidireccional}, \textit{artefactos} y \textit{control de cambios}. \\
+    \hline
+    \textbf{D3.} Desarrollo técnico & 15 & 4 & Compararon \textbf{ReqView frente a Jira} según enfoque de trabajo especificación documental y trazabilidad formal con gestión ágil de tareas e incidencias, mostrando fuentes visibles en las diapositivas y ejecutando configuración de plantilla, identificadores y filtros en vivo. \\
+    \hline
+    \textbf{D4.} Análisis y recomendación & 20 & 4 & Justificaron la pertinencia de ReqView para el proyecto de fin de curso (clasificación, vinculación y revisión) y reconocieron explícitamente dos limitaciones: el esfuerzo de mantenimiento continuo de enlaces y la necesidad de revisión humana para validar calidad semántica. \\
+    \hline
+    \textbf{D5.} Comunicación oral y visual & 25 & 4 & Exposición fluida y coordinada entre los tres integrantes, con material visual legible y respuesta técnica precisa ante la pregunta del docente sobre vinculación, demostrando el enlace \texttt{REQ-02 <-> CP-02} y el historial de cambios en vivo. \\
+    \hline
+    \textbf{D6.} Fuentes y créditos & 10 & 4 & Las diapositivas mostraron referencias y fuentes visibles con autor, año y documentación oficial de la herramienta ReqView. \\
+    \hline
+\end{tabularx}
